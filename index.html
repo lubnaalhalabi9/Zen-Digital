@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./src/input.css">
+    <link rel="stylesheet" href="./src/output.css">
+    <title>Zen Digital | Professional SPA</title>
+</head>
+<body>
+    <header class="bg-white fixed z-50 right-0 top-0 w-full py-5 shadow-sm shadow-[#cccccca1]">
+        <div class="relative mx-auto px-5 w-[80%] max-[1250px]:w-full max-[769px]:grid max-[769px]:gap-8 max-[769px]:justify-center max-[769px]:items-center flex justify-between items-center">
+            <div class="flex items-center justify-center gap-2">
+                <i class="fas fa-cube text-red text-2xl cursor-pointer"></i>
+                <h3 class="text-blue font-bold text-2xl cursor-pointer">
+                    Zen Digital
+                </h3>
+            </div>
+            <nav class="max-[769px]:hidden block nav">
+                <ul class="flex gap-10">
+                    <li class="home background-color w-fit h-fit rounded-[0.4rem] p-3 flex justify-center items-center font-medium leading-4 text-black duration-300 hover:bg-blue hover:text-white">
+                        <a href="#" id="home-link">
+                            Home
+                        </a>
+                    </li>
+                    <li class="w-fit h-fit rounded-[0.4rem] p-3 flex justify-center items-center font-medium leading-4 text-black duration-300 hover:bg-blue hover:text-white">
+                        <a href="#" id="services-link">
+                            Services
+                        </a>
+                    </li>
+                    <li class="text-black w-fit h-fit rounded-[0.4rem] p-3 flex justify-center items-center font-medium leading-4 duration-300 bg-blue hover:text-white hover:-translate-y-1">
+                        <a href="#">
+                            Get Started
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <button class="max-[769px]:block hidden absolute top-1 right-4 cursor-pointer menu">
+                <i class="fas fa-bars text-dark text-2xl"></i>
+            </button>
+            <div class="relative max-[769px]:mx-auto">
+                <button>
+                    <i id="moon" class="fas fa-moon text-dark text-xl absolute top-0 right-0 show-moon cursor-pointer"></i>
+                    <i id="sun" class="fas fa-sun text-dark text-xl absolute top-0 right-0 hide-sun cursor-pointer"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+    <div id="home">
+        <section class="bg-white2 mt-20 max-[778px]:text-center">
+            <div class="center-container flex justify-between gap-7 items-center py-16 max-[778px]:flex-col">
+                <div class="flex-[32%]">
+                    <h1 class="text-blue text-4xl font-bold leading-15">
+                        Transform Your Digital Presence
+                    </h1>
+                    <p class="text-gray2 my-6 text-lg">
+                        We create stunning websites and digital experiences that help businesses grow and succeed in the modern world.
+                    </p>
+                    <a href="#" class="bg-blue text-white inline-block w-fit py-3 px-7 rounded-md font-medium cursor-pointer duration-300 hover:bg-blue2 hover:translate-y-[-.2rem]">
+                        Get Started
+                    </a>
+                    <a href="#" class="bg-purple text-white inline-block w-fit mx-2 py-3 px-7 rounded-md font-medium cursor-pointer duration-300 hover:bg-purple2 hover:translate-y-[-.2rem]">
+                        Learn More
+                    </a>
+                </div>
+                <div class="linear w-fit flex-[32%] flex justify-center items-center gap-4 py-40 rounded-lg max-[778px]:flex-col max-[778px]:w-full">
+                    <i class="fas fa-laptop-code text-white text-7xl"></i>
+                    <p class="text-white text-xl">
+                        Digital Solutions
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="bg-white2 pt-8 max-[768px]:pt-4">
+            <div class="center-container">
+                <h2 class="text-blue text-center text-4xl font-bold">
+                    Why Choose Us
+                </h2>
+                <p class="text-gray2 text-center text-lg my-8 max-[768px]:my-4">
+                    We deliver exceptional results through our unique approach
+                </p>
+                <div class="grid max-[700px]:grid-cols-1 grid-cols-2 min-[1000px]:grid-cols-3 gap-8 py-15 max-[768px]:py-5">
+                    <div class="flex flex-col items-center justify-center p-10 rounded-lg bg-white shadow duration-300 hover:-translate-y-6">
+                        <div class="w-18 h-18 flex justify-center items-center rounded-[50%] babyblue">
+                            <i class="fas fa-lightbulb text-blue text-4xl"></i>
+                        </div>
+                        <h3 class="font-bold text-2xl my-8 text-black">
+                            Innovative Solutions
+                        </h3>
+                        <p class="text-center text-gray2 text-lg">
+                            We create cutting-edge solutions tailored to your business needs and goals.
+                        </p>
+                    </div>
+                    <div class="flex flex-col items-center justify-center p-10 rounded-lg bg-white shadow duration-300 hover:-translate-y-6">
+                        <div class="w-18 h-18 flex justify-center items-center rounded-[50%] babyblue">
+                            <i class="fas fa-rocket text-blue text-4xl"></i>
+                        </div>
+                        <h3 class="font-bold text-2xl my-8 text-black">
+                            Fast Delivery
+                        </h3>
+                        <p class="text-center text-gray2 text-lg">
+                            We understand time is money and deliver projects on time without compromising quality.
+                        </p>
+                    </div>
+                    <div class="flex flex-col items-center justify-center p-5  rounded-lg bg-white shadow duration-300 hover:-translate-y-6">
+                        <div class="w-18 h-18 flex justify-center items-center rounded-[50%] babyblue">
+                            <i class="fas fa-headset text-blue text-4xl"></i>
+                        </div>
+                        <h3 class="font-bold text-2xl my-8 text-black">
+                            24/7 Support
+                        </h3>
+                        <p class="text-center text-gray2 text-lg">
+                            Our dedicated support team is always available to help you with any issues.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="bg-white2 py-15 max-[768px]:py-5">
+            <div class="center-container bg-white py-15 rounded-xl">
+                <h2 class="text-blue text-center text-4xl font-bold">
+                    What Our Clients Say
+                </h2>
+                <p class="text-gray2 text-center text-lg mt-8">
+                    Don't just take our word for it
+                </p>
+                <!-- //////////////////////////////////////////////////////// -->
+                <div class="slider-container">
+
+                </div>
+
+                <div class="dots-container">
+
+                </div>
+                <!-- /////////////////////////////////////////////////////// -->
+            </div>
+        </section>
+    </div>
+    <div id="services" class="hide-services">
+        <section class="bg-white2 mt-20 py-20 max-[768px]:pb-7">
+            <div class="center-container">
+                <h2 class="text-blue text-center text-4xl font-bold">
+                    Our Services
+                </h2>
+                <p class="text-gray2 text-center text-lg my-8 max-[768px]:my-3">
+                    Comprehensive solutions to grow your business
+                </p>
+                <div class="grid max-[700px]:grid-cols-1 grid-cols-2 min-[1000px]:grid-cols-3 gap-8 py-15 max-[768px]:py-2">
+                    <div class="shadow duration-300 rounded-lg overflow-hidden hover:-translate-y-6">
+                        <div class="bg-blue h-50 flex justify-center items-center">
+                            <i class="fas fa-code text-2xl text-white"></i>
+                        </div>
+                        <div class="p-4 bg-white">
+                            <h3 class="font-bold text-2xl text-black my-5">
+                                Web Development
+                            </h3>
+                            <p class="text-gray2 text-lg">
+                                Custom websites and web applications built with the latest technologies and best practices.
+                            </p>
+                            <a href="#" class="bg-blue text-white inline-block w-fit mt-4 py-3 px-7 rounded-md font-medium cursor-pointer duration-300 hover:bg-blue2 hover:translate-y-[-.2rem]">
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                    <div class="shadow duration-300 rounded-lg overflow-hidden hover:-translate-y-6">
+                        <div class="bg-blue h-50 flex justify-center items-center">
+                            <i class="fas fa-paint-brush text-2xl text-white"></i>
+                        </div>
+                        <div class="p-4 bg-white">
+                            <h3 class="font-bold text-2xl text-black my-5">
+                                UI/UX Design
+                            </h3>
+                            <p class="text-gray2 text-lg">
+                                Beautiful and intuitive user interfaces that enhance user experience and drive engagement.
+                            </p>
+                            <a href="#" class="bg-blue text-white inline-block w-fit mt-4 py-3 px-7 rounded-md font-medium cursor-pointer duration-300 hover:bg-blue2 hover:translate-y-[-.2rem]">
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                    <div class="shadow duration-300 rounded-lg overflow-hidden hover:-translate-y-6">
+                        <div class="bg-blue h-50 flex justify-center items-center">
+                            <i class="fas fa-chart-line text-2xl text-white"></i>
+                        </div>
+                        <div class="p-4 bg-white">
+                            <h3 class="font-bold text-2xl text-black my-5">
+                                Digital Marketing
+                            </h3>
+                            <p class="text-gray2 text-lg">
+                                Strategic marketing campaigns to increase your online visibility and attract more customers.
+                            </p>
+                            <a href="#" class="bg-blue text-white inline-block w-fit mt-4 py-3 px-7 rounded-md font-medium cursor-pointer duration-300 hover:bg-blue2 hover:translate-y-[-.2rem]">
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="portfolio" class="bg-white2 py-20 max-[768px]:py-5">
+            <div class="center-container">
+                <h2 class="text-blue text-center text-4xl font-bold">
+                    Our Portfolio
+                </h2>
+                <p class="text-gray2 text-center text-lg my-8 max-[768px]:my-3">
+                   Check out some of our recent work
+                </p>
+                <div class="grid max-[700px]:grid-cols-1 grid-cols-2 min-[1000px]:grid-cols-3 gap-8 py-15 max-[768px]:py-4">
+                    <div class="portfolio  shadow duration-300 rounded-lg overflow-hidden hover:-translate-y-6">
+                        <div class="bg-gray5 h-50 flex justify-center items-center">
+                            <i class="fas fa-shopping-cart text-2xl text-blue"></i>
+                        </div>
+                        <div class="p-4 bg-white">
+                            <h3 class="font-bold text-2xl text-black my-5">
+                                E-Commerce Website
+                            </h3>
+                            <p class="text-gray2 text-lg">
+                                Web Development
+                            </p>
+                            <div class="flex justify-between">
+                                <a href="#" class="bg-blue text-white inline-block w-fit mt-4 py-3 px-7 rounded-md font-medium cursor-pointer duration-300 hover:bg-blue2 hover:translate-y-[-.2rem]">
+                                    View Details
+                                </a>
+                                <a href="#" class="delete bg-purple text-white inline-block w-fit mt-4 py-3 px-7 rounded-md font-medium cursor-pointer duration-300 hover:bg-purple2 hover:translate-y-[-.2rem]">
+                                    Delete
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio shadow duration-300 rounded-lg overflow-hidden hover:-translate-y-6">
+                        <div class="bg-gray5 h-50 flex justify-center items-center">
+                            <i class="fas fa-mobile-alt text-2xl text-blue"></i>
+                        </div>
+                        <div class="p-4 bg-white">
+                            <h3 class="font-bold text-2xl text-black my-5">
+                                Mobile App UI
+                            </h3>
+                            <p class="text-gray2 text-lg">
+                                UI/UX Design
+                            </p>
+                            <div class="flex justify-between">
+                                <a href="#" class="bg-blue text-white inline-block w-fit mt-4 py-3 px-7 rounded-md font-medium cursor-pointer duration-300 hover:bg-blue2 hover:translate-y-[-.2rem]">
+                                    View Details
+                                </a>
+                                <a href="#" class="delete bg-purple text-white inline-block w-fit mt-4 py-3 px-7 rounded-md font-medium cursor-pointer duration-300 hover:bg-purple2 hover:translate-y-[-.2rem]">
+                                    Delete
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio shadow duration-300 rounded-lg overflow-hidden hover:-translate-y-6">
+                        <div class="bg-gray5 h-50 flex justify-center items-center">
+                            <i class="fas fa-palette text-2xl text-blue"></i>
+                        </div>
+                        <div class="p-4 bg-white">
+                            <h3 class="font-bold text-2xl text-black my-5">
+                                Brand Identity
+                            </h3>
+                            <p class="text-gray2 text-lg">
+                                Branding
+                            </p>
+                            <div class="flex justify-between">
+                                <a href="#" class="bg-blue text-white inline-block w-fit mt-4 py-3 px-7 rounded-md font-medium cursor-pointer duration-300 hover:bg-blue2 hover:translate-y-[-.2rem]">
+                                    View Details
+                                </a>
+                                <a href="#" class="delete bg-purple text-white inline-block w-fit mt-4 py-3 px-7 rounded-md font-medium cursor-pointer duration-300 hover:bg-purple2 hover:translate-y-[-.2rem]">
+                                    Delete
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio shadow duration-300 rounded-lg overflow-hidden hover:-translate-y-6">
+                        <div class="bg-gray5 h-50 flex justify-center items-center">
+                            <i class="fas fa-chart-line text-2xl text-blue"></i>
+                        </div>
+                        <div class="p-4 bg-white">
+                            <h3 class="font-bold text-2xl text-black my-5">
+                                SEO Campaign
+                            </h3>
+                            <p class="text-gray2 text-lg">
+                                Digital Marketing
+                            </p>
+                            <div class="flex justify-between">
+                                <a href="#" class="bg-blue text-white inline-block w-fit mt-4 py-3 px-7 rounded-md font-medium cursor-pointer duration-300 hover:bg-blue2 hover:translate-y-[-.2rem]">
+                                    View Details
+                                </a>
+                                <a href="#" class="delete bg-purple text-white inline-block w-fit mt-4 py-3 px-7 rounded-md font-medium cursor-pointer duration-300 hover:bg-purple2 hover:translate-y-[-.2rem]">
+                                    Delete
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio shadow duration-300 rounded-lg overflow-hidden hover:-translate-y-6">
+                        <div class="bg-gray5 h-50 flex justify-center items-center">
+                            <i class="fas fa-briefcase text-2xl text-blue"></i>
+                        </div>
+                        <div class="p-4 bg-white">
+                            <h3 class="font-bold text-2xl text-black my-5">
+                                Business Platform
+                            </h3>
+                            <p class="text-gray2 text-lg">
+                                Web Development
+                            </p>
+                            <div class="flex justify-between">
+                                <a href="#" class="bg-blue text-white inline-block w-fit mt-4 py-3 px-7 rounded-md font-medium cursor-pointer duration-300 hover:bg-blue2 hover:translate-y-[-.2rem]">
+                                    View Details
+                                </a>
+                                <a href="#" class="delete bg-purple text-white inline-block w-fit mt-4 py-3 px-7 rounded-md font-medium cursor-pointer duration-300 hover:bg-purple2 hover:translate-y-[-.2rem]">
+                                    Delete
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio shadow duration-300 rounded-lg overflow-hidden hover:-translate-y-6">
+                        <div class="bg-gray5 h-50 flex justify-center items-center">
+                            <i class="fas fa-hashtag text-2xl text-blue"></i>
+                        </div>
+                        <div class="p-4 bg-white">
+                            <h3 class="font-bold text-2xl text-black my-5">
+                                Social Media Strategy
+                            </h3>
+                            <p class="text-gray2 text-lg">
+                                Digital Marketing
+                            </p>
+                            <div class="flex justify-between">
+                                <a href="#" class="bg-blue text-white inline-block w-fit mt-4 py-3 px-7 rounded-md font-medium cursor-pointer duration-300 hover:bg-blue2 hover:translate-y-[-.2rem]">
+                                    View Details
+                                </a>
+                                <a href="#" class="delete bg-purple text-white inline-block w-fit mt-4 py-3 px-7 rounded-md font-medium cursor-pointer duration-300 hover:bg-purple2 hover:translate-y-[-.2rem]">
+                                    Delete
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="bg-white2">
+            <div class="center-container pb-15">
+                <h2 class="text-blue text-center text-4xl font-bold">
+                    Get In Touch
+                </h2>
+                <p class="text-gray2 text-center text-lg my-8">
+                   Ready to start your project? Contact us today!
+                </p>
+                <form id="form" class="bg-white p-10 mx-auto shadow max-w-140 rounded-xl">
+                    <div class="mb-5">
+                        <label for="name" class="block mb-2 font-medium text-dark">
+                            Full Name
+                        </label>
+                        <input type="text" id="name" required class="w-full py-3 px-3 border-[#ddd] border focus:outline-none focus:border-blue rounded-lg duration-300">
+                    </div>
+                    <div class="mb-5">
+                        <label for="email" class="block mb-2 font-medium text-dark">
+                            Email Address
+                        </label>
+                        <input type="email" id="email" required class="w-full py-3 px-3 border-[#ddd] border focus:outline-none focus:border-blue rounded-lg duration-300">
+                    </div>
+                    <div class="mb-5">
+                        <label for="service" class="block mb-2 font-medium text-dark">
+                            Service Interested In
+                        </label>
+                        <select name="" id="service" class=" w-full py-3 px-3 border-[#ddd] border focus:outline-none focus:border-blue rounded-lg duration-300">
+                            <option value="web-development">Web Development</option>
+                            <option value="UI-UX">UI/UX Design</option>
+                            <option value="digital-marketing">Digital Marketing</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="mb-5">
+                        <label for="message" class="block mb-2 font-medium text-dark">
+                            Message
+                        </label>
+                        <textarea name="message" id="message" class="rounded-md w-full py-3 px-3.5  border border-[#ddd] duration-300 focus:outline-none focus:border-blue"></textarea>
+                    </div>
+                    <button type="submit" href="#" class="bg-blue text-white text-sm inline-block w-fit mt-2 py-2 px-5 rounded-md font-medium cursor-pointer duration-300 hover:bg-blue2 hover:translate-y-[-.2rem]">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </section>
+    </div>
+    <footer class="bg-dark py-10 max-[768px]:py-3">
+        <div class="center-container my-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-12">
+                <div>
+                    <h3 class="text-white text-xl font-bold">
+                        Zen Digital
+                    </h3>
+                    <p class="text-gray2 text-lg leading-8 my-5">
+                        Transforming businesses with innovative digital solutions since 2010.
+                    </p>
+                    <div class="flex gap-4 justify-start text-lg">
+                        <a href="#" class="bg-gray3 w-10 h-10 rounded-[50%] flex justify-center items-center duration-300 hover:bg-blue hover:translate-y-[-.2rem]">
+                            <i class="fab fa-facebook-f text-white underline"></i>
+                        </a>
+                        <a href="#" class="bg-gray3 w-10 h-10 rounded-[50%] flex justify-center items-center duration-300 hover:bg-blue hover:translate-y-[-.2rem]">
+                            <i class="fab fa-twitter text-white underline"></i>
+                        </a>
+                        <a href="#" class="bg-gray3 w-10 h-10 rounded-[50%] flex justify-center items-center duration-300 hover:bg-blue hover:translate-y-[-.2rem]">
+                            <i class="fab fa-instagram text-white underline"></i>
+                        </a>
+                        <a href="#" class="bg-gray3 w-10 h-10 rounded-[50%] flex justify-center items-center duration-300 hover:bg-blue hover:translate-y-[-.2rem]">
+                            <i class="fab fa-linkedin-in text-white underline"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-white text-xl font-bold">
+                        Quick Links 
+                    </h3>
+                    <ul class="my-6 text-lg">
+                        <li class="mb-3">
+                            <a href="#home" class="text-white3 hover:text-white duration-300">
+                                Home
+                            </a>
+                        </li>
+                        <li class="mb-3">
+                            <a href="#services" class="text-white3 hover:text-white duration-300">
+                                Services
+                            </a>
+                        </li>
+                        <li class="mb-3">
+                            <a href="#about" class="text-white3 hover:text-white duration-300">
+                                About Us
+                            </a>
+                        </li>
+                        <li class="mb-3">
+                            <a href="#portfolio" class="text-white3 hover:text-white duration-300">
+                                Portfolio
+                            </a>
+                        </li>
+                        <li class="mb-3">
+                            <a href="#contact" class="text-white3 hover:text-white duration-300">
+                                Contact
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white text-xl font-bold">
+                        Services
+                    </h3>
+                    <ul class="my-6 text-lg">
+                        <li class="mb-3 duration-300 ">
+                            <a href="#" class="text-white3 hover:text-white duration-300">
+                                Web Development
+                            </a>
+                        </li>
+                        <li class="mb-3 duration-300 ">
+                            <a href="#" class="text-white3 hover:text-white duration-300">
+                                UI/UX Design
+                            </a>
+                        </li>
+                        <li class="mb-3 duration-300 ">
+                            <a href="#" class="text-white3 hover:text-white duration-300">
+                                Digital Marketing
+                            </a>
+                        </li>
+                        <li class="mb-3">
+                            <a href="#" class="text-white3 hover:text-white duration-300">
+                                Branding
+                            </a>
+                        </li>
+                        <li class="mb-3">
+                            <a href="#" class="text-white3 hover:text-white duration-300">
+                                Consulting
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white text-xl font-bold">
+                        Contact Info
+                    </h3>
+                    <ul class="text-white my-6 text-lg">
+                        <li class="flex gap-1.5 items-center">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p>
+                                123 Business Ave, Suite 100
+                            </p>
+                        </li>
+                        <li class="flex gap-1.5 items-center my-3">
+                            <i class="fas fa-phone"></i>
+                            <p>
+                                +1 (555) 123-4567
+                            </p>
+                        </li>
+                        <li class="flex gap-1.5 items-center">
+                            <i class="fas fa-envelope"></i>
+                            <p>
+                                info@zendigital.com
+                            </p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="w-full h-[0.009rem] bg-gray3 my-7"></div>
+            <p class="flex justify-center items-center text-gray2 text-lg">
+                © 2025 Zen Digital. All rights reserved.
+            </p>
+        </div>
+    </footer>
+    <div class="top-btn fixed bg-blue text-white w-12 h-12 rounded-full cursor-pointer overflow-hidden right-6 bottom-6 duration-300 border-black flex justify-center items-center scale-0 hover:scale-1.1">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
+
